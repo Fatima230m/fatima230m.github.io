@@ -1,82 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fatimah Mohammed Portfolio</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 40px;
-      background: #f7f7f7;
-      color: #222;
-    }
-    .box {
-      max-width: 900px;
-      margin: auto;
-      background: white;
-      padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    }
-    img {
-      max-width: 250px;
-      border-radius: 12px;
-      margin-bottom: 20px;
-    }
-    h1, h2 {
-      margin-top: 0;
-    }
-    a {
-      color: #0066cc;
-      text-decoration: none;
-    }
-    .project-img {
-      max-width: 100%;
-      margin: 10px 0;
-      border-radius: 10px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatimah Mohammed | Electrical Engineering Portfolio</title>
+<meta name="claude:search" content="A one-page student engineering portfolio website. It shows an internship, PCB and circuit projects with photos, technical skills and contact details. Clean white layout with purple accents, like a personal resume site.">
+
+<style>
+  :root { --ink:#1d2433; --muted:#5b6475; --accent:#5b3fa0; --line:#e6e8ee; --bg:#fafafc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI", Calibri, Arial, sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
+  nav { position:sticky; top:0; background:rgba(255,255,255,.95); border-bottom:1px solid var(--line); z-index:10; }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; padding:14px 24px; }
+  nav .brand { font-weight:700; color:var(--ink); text-decoration:none; }
+  nav ul { list-style:none; display:flex; gap:22px; margin:0; padding:0; flex-wrap:wrap; }
+  nav a { color:var(--muted); text-decoration:none; font-size:15px; }
+  nav a:hover { color:var(--accent); }
+  .wrap { max-width:1040px; margin:0 auto; }
+  header.hero { padding:90px 24px 70px; background:var(--bg); border-bottom:1px solid var(--line); }
+  .hero h1 { font-size:clamp(42px,7vw,68px); margin:0; line-height:1.05; letter-spacing:-1px; }
+  .hero .sub { font-size:20px; color:var(--accent); font-weight:600; margin:14px 0 6px; }
+  .hero .meta { color:var(--muted); font-size:17px; margin:0; }
+  .hero .tags { margin-top:22px; display:flex; gap:10px; flex-wrap:wrap; }
+  .tag { border:1px solid var(--line); background:#fff; border-radius:999px; padding:5px 14px; font-size:14px; color:var(--muted); }
+  section { padding:70px 24px; border-bottom:1px solid var(--line); }
+  h2 { font-size:30px; margin:0 0 8px; }
+  .kicker { text-transform:uppercase; letter-spacing:2px; font-size:13px; color:var(--accent); font-weight:700; margin:0 0 6px; }
+  p { margin:0 0 14px; }
+  .lead { font-size:18px; color:var(--muted); max-width:760px; }
+  .project { display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center; margin-top:48px; }
+  .project.flip .media { order:2; }
+  .project img { width:100%; border-radius:10px; border:1px solid var(--line); display:block; }
+  figcaption { font-size:13px; color:var(--muted); margin-top:8px; }
+  .badge { display:inline-block; background:#efeafa; color:var(--accent); font-weight:700; font-size:13px; padding:3px 12px; border-radius:6px; margin-bottom:10px; }
+  .project h3 { font-size:24px; margin:0 0 10px; }
+  dl { margin:0; }
+  dt { font-weight:700; margin-top:10px; }
+  dd { margin:0; color:var(--muted); }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:26px; }
+  .card { border:1px solid var(--line); border-radius:10px; padding:20px 22px; background:#fff; }
+  .card h4 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  footer { padding:40px 24px 60px; color:var(--muted); font-size:14px; }
+  footer a, .contact a { color:var(--accent); }
+  @media (max-width:760px) {
+    .project, .grid2 { grid-template-columns:1fr; gap:22px; }
+    .project.flip .media { order:0; }
+    nav ul { gap:14px; }
+  }
+</style>
 </head>
 <body>
-  <div class="box">
-    <img src="Content/student-portrait.png" alt="Portrait">
-    <h1>Fatimah Mohammed</h1>
-    <p><strong>Electrical Engineering Student</strong></p>
 
-    <h2>About Me</h2>
-    <p>
-      Hi, I am Fatimah Mohammed. I am an Electrical Engineering student at Seattle Pacific University
-      with interests in circuit design, PCB development, MATLAB, LTspice, and programming.
-      I enjoy building hands-on engineering projects and combining hardware with technical problem-solving.
-    </p>
-
-    <h2>Contact</h2>
-    <p>Email: Mohammedf@spu.edu</p>
-    <p>Portfolio: <a href="https://fatima230m.github.io/">fatima230m.github.io</a></p>
-    <p>GitHub: <a href="https://github.com/fatima230m">github.com/fatima230m</a></p>
-
-    <h2>Education</h2>
-    <p>Seattle Pacific University</p>
-    <p>Major: Electrical Engineering</p>
-    <p>Graduation: June 2028</p>
-
-    <h2>Skills</h2>
-    <p>MATLAB, LTspice, Circuit Design, C++, JavaScript, Node.js, HTML, CSS</p>
-
-    <h2>Project</h2>
-    <h3>4th-Order Sallen-Key Bandpass Filter Design</h3>
-    <p>
-      Designed and analyzed a 4th-order active bandpass filter centered at 25 kHz using two cascaded
-      Sallen-Key stages. Verified transfer function behavior in MATLAB and evaluated gain at the desired
-      pass frequency and rejected frequencies using Bode plots and simulation screenshots.
-    </p>
-
-    <img class="project-img" src="Content/P1Main.png" alt="Project Main">
-    <img class="project-img" src="Content/P1Detail1.png" alt="Project Detail 1">
-    <img class="project-img" src="Content/P1Detail2.png" alt="Project Detail 2">
-    <img class="project-img" src="Content/P1Detail3.png" alt="Project Detail 3">
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Fatimah Mohammed</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#internship">Internship</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <h1>Fatimah Mohammed</h1>
+    <p class="sub">Electrical Engineering Student</p>
+    <p class="meta">B.S. Electrical Engineering, Seattle Pacific University &nbsp;|&nbsp; Expected Graduation: June 2028</p>
+    <p class="meta">Electrical Engineering Intern, Astronics AES</p>
+    <div class="tags">
+      <span class="tag">Circuit Design</span><span class="tag">PCB Layout</span>
+      <span class="tag">Electronics Testing</span><span class="tag">C++</span>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <p class="kicker">About Me</p>
+    <h2>Hardware that works on the bench</h2>
+    <p class="lead">I am a junior electrical engineering student at Seattle Pacific University. I enjoy taking a design from schematic to a real board, then testing and troubleshooting it until it works.</p>
+    <p class="lead">Since June 2026 I have been an electrical engineering intern at Astronics AES. I am continuing with the company through graduation, part time during the school year and full time in the summer.</p>
+  </div>
+</section>
+
+<section id="internship">
+  <div class="wrap">
+    <p class="kicker">Internship</p>
+    <h2>Astronics AES, Kirkland, WA</h2>
+    <p class="lead">Electrical Engineering Intern, hardware team. June 2026 to present.</p>
+    <div class="project">
+      <div class="media">
+        <figure style="margin:0">
+          <img src="images/astronics-team.jpg" alt="Fatimah with the Astronics AES hardware team at a team lunch">
+          <figcaption>With the Astronics AES hardware team.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <dl>
+          <dt>What I did</dt>
+          <dd>Designed custom test boards for the CableEye cable tester (see Projects below), from schematic and layout to built, working hardware.</dd>
+          <dt>Tools</dt>
+          <dd>PADS Designer (schematic) and PADS Layout, CableEye M2 tester, multimeter for continuity checks.</dd>
+          <dt>Other work</dt>
+          <dd>Verified parts against approved distributors (DigiKey, Mouser, Arrow, Avnet), managed component libraries, built ribbon-cable assemblies, and joined engineering design meetings.</dd>
+          <dt>Certification</dt>
+          <dd>IPC certified, Summer 2026.</dd>
+          <dt>Role</dt>
+          <dd>Individual contributor on a team of engineers, mentored by a staff engineer.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <p class="kicker">Projects</p>
+    <h2>Selected work</h2>
+
+    <div class="project">
+      <div class="media">
+        <figure style="margin:0">
+          <img src="images/cableeye-boards.jpg" alt="Purple custom CableEye loopback test boards with DB44, DB25 and twinax connectors">
+          <figcaption>The finished boards next to the CableEye tester.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <span class="badge">Individual project &middot; Internship</span>
+        <h3>CableEye Loopback Test Boards</h3>
+        <dl>
+          <dt>Problem</dt>
+          <dd>The standard CableEye boards could not test several cables the team builds, including an LFH-60 to DB25 + twinax breakout cable.</dd>
+          <dt>What I built</dt>
+          <dd>Custom mixed-connector boards (LFH-60, DB25, DB44, twinax) that plug into the CableEye tester so all six cables can be tested.</dd>
+          <dt>Challenge</dt>
+          <dd>Sharing tester pins across different connector types, fixing schematic errors, and tracking down a short during testing.</dd>
+          <dt>Skills</dt>
+          <dd>Schematic capture, PCB layout, BOM sourcing, cable assembly, debugging.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="project flip">
+      <div class="media">
+        <figure style="margin:0">
+          <img src="images/cableeye-boards-testing.jpg" alt="Test boards connected to the CableEye tester with twinax cables">
+          <figcaption>Bench testing the boards on the CableEye M2.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <h3>From design to bench test</h3>
+        <p>After layout, the boards were fabricated and assembled. I then connected them to the tester with twinax and ribbon cables and ran continuity checks to confirm every connection.</p>
+        <p>The boards are now built and in bench testing.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="media">
+        <figure style="margin:0">
+          <img src="images/power-supply-pcb.jpg" alt="Green dual adjustable power supply PCB with potentiometers, regulators and output terminals">
+          <figcaption>My assembled power supply board.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <span class="badge">Individual project &middot; EE 3721</span>
+        <h3>Dual Adjustable Power Supply PCB</h3>
+        <dl>
+          <dt>Goal</dt>
+          <dd>Turn AC wall power into several regulated DC outputs: fixed &plusmn;12 V and +5 V, an adjustable 0 to +10 V output, and adjustable &plusmn;1.5 to 19 V.</dd>
+          <dt>Approach</dt>
+          <dd>Bridge rectifier and filter capacitors, then LM317/LM337 adjustable regulators, 7805/7912 fixed regulators, and an LM741 op-amp stage.</dd>
+          <dt>Process</dt>
+          <dd>Simulated in LTspice, designed the board in Altium Designer, created fabrication files, then assembled and tested it.</dd>
+          <dt>Skills</dt>
+          <dd>Power electronics, PCB design, simulation, soldering, lab testing.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="project flip">
+      <div class="media">
+        <div class="card" style="text-align:center;padding:40px 22px">
+          <h4>Signal path</h4>
+          <p>IR signal &rarr; Sallen-Key stage 1 &rarr; Sallen-Key stage 2 &rarr; filtered output</p>
+          <p style="margin-top:10px">Pass: 25 kHz &nbsp;|&nbsp; Block: 10 kHz and 17 kHz</p>
+        </div>
+      </div>
+      <div>
+        <span class="badge">Individual project &middot; Coursework</span>
+        <h3>IR Bandpass Filter</h3>
+        <dl>
+          <dt>Goal</dt>
+          <dd>Design an active filter that passes a 25 kHz infrared signal and blocks interference at 10 kHz and 17 kHz.</dd>
+          <dt>Approach</dt>
+          <dd>Two Sallen-Key filter stages, with the frequency response checked in MATLAB and LTspice.</dd>
+          <dt>Skills</dt>
+          <dd>Analog filter design, circuit analysis, MATLAB, LTspice.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="kicker">Skills</p>
+    <h2>Technical skills</h2>
+    <div class="grid2">
+      <div class="card"><h4>Design and simulation</h4><p>Altium Designer, PADS Designer and Layout, LTspice, MATLAB</p></div>
+      <div class="card"><h4>Hardware</h4><p>PCB layout, soldering, cable assembly, continuity testing, oscilloscopes, troubleshooting</p></div>
+      <div class="card"><h4>Programming</h4><p>C++, Arduino</p></div>
+      <div class="card"><h4>Certification</h4><p>IPC Certified (Summer 2026)</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2>Let's connect</h2>
+    <p class="lead">Email: <a href="mailto:mohammedf@spu.edu">mohammedf@spu.edu</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>All photos are of my own work and were taken by me, except the team photo, taken at an Astronics AES team lunch.</p>
+    <p>&copy; 2026 Fatimah Mohammed</p>
+  </div>
+</footer>
+
 </body>
 </html>
